@@ -1,3 +1,3 @@
-const x = "Heverton Eduardo Peres"
-
-export { x }
+export * from "./projeto"
+export * from "./shared"
+export * from "./tecnologia"

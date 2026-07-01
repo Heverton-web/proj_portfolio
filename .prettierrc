@@ -3,5 +3,35 @@
 	"tabWidth": 4,
 	"useTabs": true,
 	"semi": false,
-	"singleQuote": false
+	"singleQuote": false,
+	"arrowParens": "always",
+	"bracketSpacing": true,
+	"endOfLine": "lf",
+	"trailingComma": "all",
+	"overrides": [
+		{
+			"files": "*.json",
+			"options": {
+				"tabWidth": 2,
+				"useTabs": false,
+				"singleQuote": false
+			}
+		},
+		{
+			"files": "*.md",
+			"options": {
+				"tabWidth": 2,
+				"useTabs": false
+			}
+		},
+		{
+			"files": "*.mjs",
+			"options": {
+				"tabWidth": 2,
+				"useTabs": false,
+				"semi": true,
+				"singleQuote": false
+			}
+		}
+	]
 }
